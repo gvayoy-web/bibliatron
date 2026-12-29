@@ -1,0 +1,637 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="papel"] {
+  --bg: #FAF8F5;
+  --bg-elevated: #FFFFFF;
+  --bg-surface: #F2EEE6;
+  --bg-header: rgba(250, 248, 245, 0.87);
+  --text: #2D2A26;
+  --text-secondary: #5B544A;
+  --text-muted: #8C8275;
+  --border: #E5DFD3;
+  --border-subtle: #EEE9DF;
+  --accent: #8C8275;
+  --accent-warm: #D87D6A;
+  --highlight-bg: rgba(212, 163, 115, 0.22);
+  --paper-grain-opacity: 0.035;
+  --vignette: rgba(140, 130, 117, 0.06);
+  --note-paper-base: #FCF9F2;
+  --note-mix: 14%;
+  --note-pulp: #FBF8F1;
+  --note-pulp-shadow: rgba(120, 102, 82, 0.20);
+  --note-ink: #38312A;
+  --note-line: rgba(120, 106, 90, 0.09);
+  --note-shadow:
+    0 1px 1px rgba(45, 42, 38, 0.05),
+    0 5px 12px -4px rgba(45, 42, 38, 0.11),
+    0 14px 26px -14px rgba(45, 42, 38, 0.12);
+  --pill-shadow: 0 2px 10px rgba(45, 42, 38, 0.05), 0 1px 2px rgba(45, 42, 38, 0.03);
+  --card-shadow: 0 1px 3px rgba(45, 42, 38, 0.03), 0 6px 20px rgba(45, 42, 38, 0.025);
+  --scrim: rgba(45, 42, 38, 0.36);
+  --selection: rgba(216, 125, 106, 0.22);
+  color-scheme: light;
+}
+
+[data-theme="sepia"] {
+  --bg: #F4ECD8;
+  --bg-elevated: #FBF5E6;
+  --bg-surface: #EAE0C7;
+  --bg-header: rgba(244, 236, 216, 0.87);
+  --text: #3D3226;
+  --text-secondary: #5D4D3C;
+  --text-muted: #84725C;
+  --border: #DCD0B3;
+  --border-subtle: #E6DAC0;
+  --accent: #7A6751;
+  --accent-warm: #C86F5B;
+  --highlight-bg: rgba(180, 128, 72, 0.22);
+  --paper-grain-opacity: 0.045;
+  --vignette: rgba(112, 88, 56, 0.10);
+  --note-paper-base: #FCF6E7;
+  --note-mix: 16%;
+  --note-pulp: #FBF5E4;
+  --note-pulp-shadow: rgba(112, 86, 54, 0.24);
+  --note-ink: #3E3123;
+  --note-line: rgba(112, 86, 54, 0.10);
+  --note-shadow:
+    0 1px 1px rgba(61, 50, 38, 0.06),
+    0 6px 14px -4px rgba(61, 50, 38, 0.13),
+    0 14px 26px -14px rgba(61, 50, 38, 0.14);
+  --pill-shadow: 0 2px 10px rgba(61, 50, 38, 0.06), 0 1px 2px rgba(61, 50, 38, 0.03);
+  --card-shadow: 0 1px 3px rgba(61, 50, 38, 0.04), 0 6px 20px rgba(61, 50, 38, 0.03);
+  --scrim: rgba(61, 50, 38, 0.38);
+  --selection: rgba(216, 125, 106, 0.22);
+  color-scheme: light;
+}
+
+[data-theme="rosa"] {
+  --bg: #FDF4F6;
+  --bg-elevated: #FFFBFB;
+  --bg-surface: #F6E6EB;
+  --bg-header: rgba(253, 244, 246, 0.87);
+  --text: #3C2B32;
+  --text-secondary: #6C515C;
+  --text-muted: #9D7F8B;
+  --border: #EDD5DD;
+  --border-subtle: #F4E3E9;
+  --accent: #C98296;
+  --accent-warm: #CF7E95;
+  --highlight-bg: rgba(219, 154, 173, 0.26);
+  --paper-grain-opacity: 0.034;
+  --vignette: rgba(190, 122, 143, 0.09);
+  --note-paper-base: #FFF9FA;
+  --note-mix: 15%;
+  --note-pulp: #FFF9F8;
+  --note-pulp-shadow: rgba(140, 88, 104, 0.19);
+  --note-ink: #432F37;
+  --note-line: rgba(168, 108, 126, 0.10);
+  --note-shadow:
+    0 1px 1px rgba(60, 43, 50, 0.05),
+    0 6px 14px -4px rgba(130, 76, 94, 0.11),
+    0 14px 28px -14px rgba(130, 76, 94, 0.13);
+  --pill-shadow: 0 2px 10px rgba(140, 82, 102, 0.08), 0 1px 2px rgba(140, 82, 102, 0.04);
+  --card-shadow: 0 1px 3px rgba(140, 82, 102, 0.04), 0 6px 20px rgba(140, 82, 102, 0.035);
+  --scrim: rgba(60, 43, 50, 0.34);
+  --selection: rgba(207, 126, 149, 0.26);
+  color-scheme: light;
+}
+
+[data-theme="noche"] {
+  --bg: #181816;
+  --bg-elevated: #21201D;
+  --bg-surface: #262521;
+  --bg-header: rgba(24, 24, 22, 0.87);
+  --text: #D6D2CA;
+  --text-secondary: #ACA69C;
+  --text-muted: #837D73;
+  --border: #2C2A26;
+  --border-subtle: #24221E;
+  --accent: #A09689;
+  --accent-warm: #D87D6A;
+  --highlight-bg: rgba(212, 163, 115, 0.20);
+  --paper-grain-opacity: 0.038;
+  --vignette: rgba(0, 0, 0, 0.30);
+  --note-paper-base: #2A2824;
+  --note-mix: 18%;
+  --note-pulp: #49443C;
+  --note-pulp-shadow: rgba(0, 0, 0, 0.45);
+  --note-ink: #DDD8CE;
+  --note-line: rgba(255, 248, 232, 0.055);
+  --note-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.28),
+    0 8px 18px -6px rgba(0, 0, 0, 0.46),
+    0 18px 30px -16px rgba(0, 0, 0, 0.50);
+  --pill-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+  --card-shadow: 0 2px 10px rgba(0, 0, 0, 0.20);
+  --scrim: rgba(0, 0, 0, 0.62);
+  --selection: rgba(126, 154, 123, 0.28);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-hand: "Caveat", "Lora", cursive;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  transition: background-color 320ms ease, color 320ms ease;
+  overscroll-behavior-y: none;
+}
+
+::selection {
+  background: var(--selection);
+}
+
+/* Tactile fine-art paper canvas with delicate ambient edge vignette */
+.paper-canvas::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: var(--paper-grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
+
+.paper-canvas::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(ellipse at 50% 42%, transparent 54%, var(--vignette) 100%);
+}
+
+.font-scripture {
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+.font-ui {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.font-handwriting {
+  font-family: "Caveat", "Lora", cursive;
+  letter-spacing: 0.005em;
+}
+
+/* Pastel Mildliner watercolor highlight behind annotated scripture */
+.verse-mildliner {
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0.06em 0.2em;
+  margin: 0 -0.1em;
+  border-radius: 3px 5px 4px 2px;
+}
+
+/* Safe area utilities for iOS standalone PWA */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Smooth 60fps CSS accordion for real torn-paper notes */
+.note-accordion {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 380ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 260ms ease,
+    margin 380ms cubic-bezier(0.22, 1, 0.36, 1);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.note-accordion[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-top: 0.85rem;
+  margin-bottom: 1.05rem;
+}
+
+.note-accordion-inner {
+  overflow: hidden;
+  padding: 12px 10px 14px 4px;
+  margin: -10px -8px -10px -2px;
+}
+
+/* ===========================================================
+   REAL HAND-TORN COTTON PAPER NOTE SLIP
+   =========================================================== */
+.real-paper-wrap {
+  position: relative;
+  transform: rotate(var(--note-tilt, -0.55deg)) translateY(-6px);
+  transform-origin: 18% 0%;
+  transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.note-accordion[data-open="true"] .real-paper-wrap,
+.real-paper-wrap--static {
+  transform: rotate(var(--note-tilt, -0.55deg)) translateY(0);
+}
+
+.real-paper-card {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  filter: drop-shadow(0 1px 1px rgba(45, 38, 30, 0.08))
+    drop-shadow(0 6px 14px rgba(45, 38, 30, 0.11));
+}
+
+[data-theme="noche"] .real-paper-card {
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.4))
+    drop-shadow(0 10px 22px rgba(0, 0, 0, 0.48));
+}
+
+[data-theme="rosa"] .real-paper-card {
+  filter: drop-shadow(0 1px 1px rgba(130, 74, 92, 0.08))
+    drop-shadow(0 7px 16px rgba(130, 74, 92, 0.12));
+}
+
+.real-paper-edge {
+  width: 15px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.real-paper-body {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 1.05rem 1.05rem 0.85rem 0.78rem;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 4px;
+  overflow: hidden;
+  /* Delicate horizontal stationery rule lines + soft organic corner warmth */
+  background-image:
+    radial-gradient(ellipse at 100% 100%, rgba(0, 0, 0, 0.025) 0%, transparent 45%),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent 25px,
+      var(--note-line) 25px,
+      var(--note-line) 26px
+    );
+  background-position: 0 0, 0 14px;
+}
+
+/* Tactile cotton paper fiber grain overlay inside the slip itself */
+.real-paper-body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.085;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='1'/%3E%3C/svg%3E");
+}
+
+[data-theme="noche"] .real-paper-body::before {
+  opacity: 0.09;
+  mix-blend-mode: screen;
+}
+
+/* Subtle curled top/bottom raw paper fiber rim */
+.real-paper-body::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  border-right: 1px solid rgba(0, 0, 0, 0.045);
+  border-bottom: 1.5px solid var(--note-pulp-shadow);
+  opacity: 0.55;
+}
+
+[data-theme="noche"] .real-paper-body::after {
+  border-top-color: rgba(255, 248, 232, 0.09);
+  border-right-color: rgba(255, 248, 232, 0.05);
+}
+
+/* Translucent matte washi tape piece holding the paper slip */
+.washi-tape {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 58px;
+  height: 17px;
+  transform: translateX(-50%) rotate(-1.6deg);
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0.78;
+  /* Torn tape ends on left and right */
+  clip-path: polygon(
+    2% 0%, 98% 2%,
+    100% 22%, 96% 42%, 100% 62%, 97% 84%, 99% 100%,
+    1% 98%,
+    3% 76%, 0% 54%, 3% 32%, 0% 14%
+  );
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  background-image:
+    repeating-linear-gradient(
+      115deg,
+      rgba(255, 255, 255, 0.22) 0px,
+      rgba(255, 255, 255, 0.22) 4px,
+      transparent 4px,
+      transparent 9px
+    );
+}
+
+[data-theme="noche"] .washi-tape {
+  opacity: 0.62;
+  background-image:
+    repeating-linear-gradient(
+      115deg,
+      rgba(255, 255, 255, 0.12) 0px,
+      rgba(255, 255, 255, 0.12) 4px,
+      transparent 4px,
+      transparent 9px
+    );
+}
+
+/* ===========================================================
+   RIP-THROUGH-VERSE OVERLAY EFFECT
+   The note literally tears open across the middle of the verse
+   =========================================================== */
+.rip-stage {
+  position: relative;
+  transition: padding 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rip-fragment-top,
+.rip-fragment-bottom {
+  transition:
+    opacity 320ms ease,
+    filter 320ms ease,
+    transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rip-stage[data-open="true"] .rip-fragment-top {
+  opacity: 0.68;
+  filter: blur(0.25px);
+  transform: translateY(-2px);
+}
+
+.rip-stage[data-open="true"] .rip-fragment-bottom {
+  opacity: 0.68;
+  filter: blur(0.25px);
+  transform: translateY(2px);
+}
+
+.rip-accordion {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  position: relative;
+  z-index: 12;
+  transition:
+    grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 260ms ease,
+    margin 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rip-accordion[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  /* Negative vertical overlap makes the torn paper physically sit OVER the broken verse lines */
+  margin-top: -0.78em;
+  margin-bottom: -0.68em;
+}
+
+.rip-accordion-inner {
+  overflow: hidden;
+  padding: 14px 8px 16px 6px;
+  margin: -10px -8px -12px -8px;
+}
+
+/* Horizontal rip-reveal animation sweeping from the right margin indicator across the verse */
+.rip-slip-wrap {
+  position: relative;
+  transform-origin: 96% 50%;
+  clip-path: inset(0 0 0 100%);
+  transform: rotate(var(--note-tilt, -0.9deg)) scale(0.97);
+  transition:
+    clip-path 440ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 440ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rip-accordion[data-open="true"] .rip-slip-wrap {
+  clip-path: inset(-18px -18px -18px -18px);
+  transform: rotate(var(--note-tilt, -0.9deg)) scale(1);
+}
+
+.rip-slip-stack {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  filter:
+    drop-shadow(0 -3px 6px rgba(40, 32, 24, 0.10))
+    drop-shadow(0 8px 16px rgba(40, 32, 24, 0.18));
+}
+
+[data-theme="noche"] .rip-slip-stack {
+  filter:
+    drop-shadow(0 -4px 8px rgba(0, 0, 0, 0.42))
+    drop-shadow(0 12px 24px rgba(0, 0, 0, 0.62));
+}
+
+[data-theme="rosa"] .rip-slip-stack {
+  filter:
+    drop-shadow(0 -3px 6px rgba(130, 74, 92, 0.11))
+    drop-shadow(0 9px 18px rgba(130, 74, 92, 0.17));
+}
+
+.rip-edge-h {
+  display: block;
+  width: 100%;
+  height: 11px;
+  flex-shrink: 0;
+}
+
+.rip-slip-body {
+  position: relative;
+  padding: 0.72rem 1rem 0.68rem 1rem;
+  overflow: hidden;
+  background-image:
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.14) 0%, transparent 72%),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent 24px,
+      var(--note-line) 24px,
+      var(--note-line) 25px
+    );
+  background-position: 0 0, 0 10px;
+}
+
+.rip-slip-body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.09;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.18' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='1'/%3E%3C/svg%3E");
+}
+
+[data-theme="noche"] .rip-slip-body::before {
+  opacity: 0.10;
+  mix-blend-mode: screen;
+}
+
+/* Soft corner washi-tape on the rip overlay */
+.washi-tape-corner {
+  position: absolute;
+  top: -4px;
+  right: 16px;
+  width: 46px;
+  height: 14px;
+  transform: rotate(3.2deg);
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0.80;
+  clip-path: polygon(
+    3% 0%, 97% 2%,
+    100% 28%, 95% 55%, 100% 82%, 97% 100%,
+    2% 97%,
+    0% 70%, 4% 40%, 0% 14%
+  );
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.09);
+  background-image:
+    repeating-linear-gradient(
+      115deg,
+      rgba(255, 255, 255, 0.24) 0px,
+      rgba(255, 255, 255, 0.24) 3.5px,
+      transparent 3.5px,
+      transparent 8px
+    );
+}
+
+[data-theme="noche"] .washi-tape-corner {
+  opacity: 0.62;
+}
+
+/* Soft editorial cards */
+.editorial-card {
+  background-color: var(--bg-elevated);
+  border-color: var(--border-subtle);
+  box-shadow: var(--card-shadow);
+}
+
+.editorial-pill {
+  background-color: var(--bg-elevated);
+  border-color: var(--border);
+  box-shadow: var(--pill-shadow);
+}
+
+/* Custom sleek range slider for font size */
+input[type="range"].bibliatron-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--border);
+  outline: none;
+}
+input[type="range"].bibliatron-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--text);
+  border: 2.5px solid var(--bg-elevated);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  transition: transform 140ms ease;
+}
+input[type="range"].bibliatron-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+input[type="range"].bibliatron-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--text);
+  border: 2.5px solid var(--bg-elevated);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+/* Editorial scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes versePulse {
+  0% {
+    background-color: var(--highlight-bg);
+  }
+  70% {
+    background-color: var(--highlight-bg);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.verse-jump-highlight {
+  animation: versePulse 2.4s ease-out forwards;
+  border-radius: 8px;
+}
+
+@keyframes viewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.view-enter {
+  animation: viewFadeIn 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .note-accordion,
+  .real-paper-wrap,
+  .view-enter,
+  .verse-jump-highlight {
+    transition: none !important;
+    animation: none !important;
+  }
+}
